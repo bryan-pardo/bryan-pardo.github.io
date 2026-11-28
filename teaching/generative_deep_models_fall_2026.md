@@ -451,7 +451,7 @@ Possible projects:
 1. [Stable Audio Open](https://arxiv.org/abs/2407.14358): A July 2024 paper that describes the architecture of Stability AI's open-source audio generation model
 
 1. [Building a Diffusion Transformer (DiT) from Scratch in PyTorch](https://medium.com/@zdj0712/from-vision-transformers-to-diffusion-transformers-dit-e2933a52f7c8): A 2026 Medium post that walks you through how to make a diffusion transformer
-
+ 
 
 #### Making diffusion faster
 
