@@ -494,11 +494,16 @@ Possible projects:
 
 1. [DITTO:Diffusion Inference-Time T-Optimization for Music Generation](https://ditto-music.github.io/web/)
 
-### Raising Awareness about ethical and societal effects of GenAI
+
+### Who should own AI-generated works?
+
+1. [The US Copyright Office Report on Copyright and Artificial Intelligence](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf): Spoiler: AI-generated work is not copyrightable....unless you do something to the output, too.
 
 1. [Pam Samuelson's AI Meets Copyright](https://www.youtube.com/watch?v=6sDGIrVO6mo). This is a video lecture on generative AI and copyright law from one of top copyright scholars in the USA.
 
 1. [Allocating Ownership Rights in Computer Generated Works](https://www.law.berkeley.edu/wp-content/uploads/2024/01/Pam-Samuelson-Allocating-Ownership-Rights-in-Computer-Generated-Works.pdf)
+
+### Raising Awareness about ethical and societal effects of GenAI
 
 1. [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](http://faculty.washington.edu/ebender/papers/Stochastic_Parrots.pdf): This is the paper that Timnit Gebru and Margaret Mitchell got fired from Google's Ethical AI team for publishing.
 
