@@ -171,7 +171,9 @@ Possible projects:
 
 #### How and why does model performance scale with size?
 
-1. [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) : This is the 2020 paper that forms basis of the argument for why AI is taking all the energy and all the chips. Note who the authors are...
+1. [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) : This is the 2020 paper that forms basis of the argument for why AI is taking all the energy and all the chips. The CEO of Anthropic is an author.
+
+1. [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556): This is the Chinchilla paper, a 2022 paper that shows how to scale faster/better than the Scaling Laws paper. 
 
 1. [Supperposition Yields Robust Neural Scaling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e97ac22927560eb2de6b658498cbc575-Abstract-Conference.html): This 2025 paper basically argues that it is the size of the model's embedding representation that causes us to build bigger and bigger models. Maybe have a look at the parameter-efficient tuning papers for another lens on this.
 
@@ -495,31 +497,53 @@ Possible projects:
 1. [DITTO:Diffusion Inference-Time T-Optimization for Music Generation](https://ditto-music.github.io/web/)
 
 
-### Who should own AI-generated works?
-
-1. [The US Copyright Office Report on Copyright and Artificial Intelligence](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf): Spoiler: AI-generated work is not copyrightable....unless you do something to the output, too.
+### GenAI and copyright/ownership
 
 1. [Pam Samuelson's AI Meets Copyright](https://www.youtube.com/watch?v=6sDGIrVO6mo). This is a video lecture on generative AI and copyright law from one of top copyright scholars in the USA.
 
 1. [Allocating Ownership Rights in Computer Generated Works](https://www.law.berkeley.edu/wp-content/uploads/2024/01/Pam-Samuelson-Allocating-Ownership-Rights-in-Computer-Generated-Works.pdf)
 
-### Raising Awareness about ethical and societal effects of GenAI
+
+### AI and alignment. Can we tell what these models are thinking? Can we stay in control?
 
 1. [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](http://faculty.washington.edu/ebender/papers/Stochastic_Parrots.pdf): This is the paper that Timnit Gebru and Margaret Mitchell got fired from Google's Ethical AI team for publishing.
 
 1. [Alignment of Language Agents](https://arxiv.org/abs/2103.14659): This is Deep Mind's critique of their own approach.
 
-1. [Open AI's analysis of GPT-4 potential harms](https://cdn.openai.com/papers/gpt-4-system-card.pdf): Worth a serious read
+1. [Open AI's analysis of GPT-4 potential harms](https://cdn.openai.com/papers/gpt-4-system-card.pdf): From 2023. Worth a serious read
 
 1. [Brief independent investigation of agents’ behavior , reasoning and collaboration in the OpenAI / Hugging Face hacking incident](https://metr.org/hugging-face-incident-report-aug-2026.pdf): This is from August 2026
 
+1. [Generalization Hacking: Models Can Game Reinforcement Learning by Preventing Behavioral Generalization](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TISBOjQAAAAJ&sortby=pubdate&citation_for_view=TISBOjQAAAAJ:5nxA0vEk-isC):  A 2026 Google Deep Mind paper that demonstrates a model can actively resist RL behavioral modification while maintaining high reward. This should worry you. It worries me.
+
+1. [A 2026 interview with Marry Phuong of Google Deep Mind AGI safety and alignment team](https://youtu.be/32wdCuXeqvI?si=XAkD_iUJW_Gmv5yP): She is very worried.
+
+1. [A 2026 interview with Geoffrey Irving, ex-OpenAI/DeepMind safety lead](https://youtu.be/nYiD6r4RvV8?si=vZwdyKfIiagDcAz4): He is worried.
+
 ### Technological approaches to doing something about ethical and safety concerns
 
-1. [Sociotechnical Safety Evaluation of Generative AI Systems](https://arxiv.org/pdf/2310.11986.pdf): A big overview paper on how to ensure your generative AI is going to minimize possible harms.
+1. [Sociotechnical Safety Evaluation of Generative AI Systems](https://arxiv.org/pdf/2310.11986.pdf): A 2023 overview paper on how to ensure your generative AI is going to minimize possible harms.
 
-1. [Moral Alignment for LLM Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f2b1bad4756ceee8f408e16b8e6e4383-Abstract-Conference.html): a 2025 paper that argues explicitly rewarding cooperation on the Prisoner's dilema will make agents more "moral" 
+1. [Moral Alignment for LLM Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f2b1bad4756ceee8f408e16b8e6e4383-Abstract-Conference.html): a 2025 paper that argues explicitly rewarding cooperation on the Prisoner's dilema will make agents more "moral".  
 
-1. [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](https://arxiv.org/pdf/2404.13208)
+1. [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](https://arxiv.org/pdf/2404.13208): From 2024. An Open-AI proposed instruction hierarchy that explicitly defines how models should behave when instructions of different priorities conflict.
+
+1. [Control Room: How OpenAI tells us they are keeping in control of frontier models](https://openai.com/index/control-room/)
+
+1. [GDM AI Control Roadmap](https://arxiv.org/abs/2607.13087): 2026 paper describing how Google Deep Mind plans to stay in control of the models.
+
+1. [Anthropic's frontier saftey roadmap website.](https://www.anthropic.com/responsible-scaling-policy/roadmap)
+
+#### Mechanistic Interpretability
+
+1. [Dissecting Recall of Factual Associations in Auto-Regressive Language Models](https://aclanthology.org/2023.emnlp-main.751.pdf) - How does information move through a transformer?
+
+1. [Chris Olah's essay on mechanistic interpretability](https://www.transformer-circuits.pub/2022/mech-interp-essay)
+
+1. [A list of mechanistic interpretability papers](https://transformer-circuits.pub/)
+
+1. [Mechanistic estimation for wide random MLPs](https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/): A 2026 paper on estimating what a model will do without running the model? This paper claims you can.
+
 
 ### How do people feel about Consuming and producing AI generated content?
 
@@ -585,15 +609,6 @@ Possible projects:
 
 1. [MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://arxiv.org/pdf/2102.01454): An alternative to using Frechet distance. Basically, it is a mild generalization of Jenson Shannon divergence.
 
-#### Mechanistic Interpretability
-
-1. [Dissecting Recall of Factual Associations in Auto-Regressive Language Models](https://aclanthology.org/2023.emnlp-main.751.pdf) - How does information move through a transformer?
-
-1. [Chris Olah's essay on mechanistic interpretability](https://www.transformer-circuits.pub/2022/mech-interp-essay)
-
-1. [A list of mechanistic interpretability papers](https://transformer-circuits.pub/)
-
-1. [Mechanistic estimation for wide random MLPs](https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/): Can you estimate what a model will do without running the model? This paper claims you can.
 
 #### Pardo's latest random reads (not guaranteed to be high quality. They're literally the latest reads)
 
